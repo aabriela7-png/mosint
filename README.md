@@ -69,7 +69,7 @@ Mosint supports config file as default located at `$HOME/.mosint.yaml`. It allow
 
 # Usage
 ```sh
-mosint example@email.com
+mosint araldimaria757@gmail.com
 ```
 Call the help (`-h`) flag for more information on usage.
 
